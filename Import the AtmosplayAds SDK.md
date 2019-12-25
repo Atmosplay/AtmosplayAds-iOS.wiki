@@ -28,22 +28,22 @@ If you're new to CocoaPods, see their [official documentation](https://guides.co
 
 4. Add the following frameworks to your project by clicking on your application’s target, then clicking Build Phases and expanding the Link Binary With Libraries group.  
 
-The AtmosplayAdsSDK requires the following frameworks:
+   The AtmosplayAdsSDK requires the following frameworks:
 
-   - `UIKit`
-   - `Foundation`
-   - `WebKit`
-   - `SystemConfiguration`
-   - `MobileCoreServices`
-   - `AdSupport`
-   - `CoreTelephony`
-   - `StoreKit`
-   - `Security`
-   - `AudioToolbox`
-   - `CoreMotion`
-   - `AVFoundation`
-   - `CoreMedia`
-   - `xml2`
+    - `UIKit`
+    - `Foundation`
+    - `WebKit`
+    - `SystemConfiguration`
+    - `MobileCoreServices`
+    - `AdSupport`
+    - `CoreTelephony`
+    - `StoreKit`
+    - `Security`
+    - `AudioToolbox`
+    - `CoreMotion`
+    - `AVFoundation`
+    - `CoreMedia`
+    - `xml2`
 
 ## App Transport Security
 

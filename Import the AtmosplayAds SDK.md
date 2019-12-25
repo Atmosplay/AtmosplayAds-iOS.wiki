@@ -20,7 +20,7 @@ If you're new to CocoaPods, see their [official documentation](https://guides.co
 
 2. Add the `-ObjC` linker flag to Other Linker Flags in your project's build settings:
 
-<img src='resource/add_objc.png'>
+<img src='resources/add_objc.png'>
 
 3. Add the `$(SDKROOT)/usr/include/libxml2` path to Header Search Paths in your project's build settings:
 

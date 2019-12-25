@@ -87,7 +87,7 @@ self.nativeAd.delegate = self;
 You need to check callback state in `AtmosplayNative`. If the state is successful, a `AtmosplayNativeAdModel` type object will be returned. Then you need to render ad in proper time and display the ad.
 
 *Attention:*   
-*- When the ad has been rendered and displayed, you need to notify Atmosplay Ads by calling `reportImpression:view:` method.*
+*- When the ad has been rendered and displayed, you need to notify Atmosplay Ads by calling `reportImpression:view:` method.*  
 *- Call `registerViewForInteraction: nativeAd:` method to binding `AtmosplayNative` and UIView (view you used to display native ad). Please make `view.userInteractionEnabled = YES`;*
 
 ### Implementing AtmosplayNative events 

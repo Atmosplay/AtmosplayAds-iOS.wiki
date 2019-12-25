@@ -13,5 +13,5 @@
 - [Native](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Native)
 
 # [Tools and Debugging](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Tools_and_Debugging)
-- [GDPR]()
-- [Test ID]()
+- [GDPR](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Tools_and_Debugging#gdpr)
+- [Test ID](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Tools_and_Debugging#test-id)

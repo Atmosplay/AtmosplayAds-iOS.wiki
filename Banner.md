@@ -1,5 +1,8 @@
 ## Create a AtmosplayBanner
 
+A `AtmosplayBanner` can be instantiated directly.   
+Here's an example of how to create a `AtmosplayBanner`, with a banner size of 320x50:
+
 ```objective-c
 #import <AtmosplayAds/AtmosplayBanner.h>
 @interface AtmosplayBannerViewController () <AtmosplayBannerDelegate>

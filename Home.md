@@ -6,5 +6,5 @@ Once you've integrated the SDK, you can proceed to implement one or more of the 
 ## Prerequisites
 
 - Use Xcode 10 or higher
-- Target iOS 9.0 or higher
+- Target iOS 8.0 or higher
 - Recommended: Create an [Atmosplay account and register an app](https://github.com/Atmosplay/Help-Center-for-Publisher/blob/master/guides.md).

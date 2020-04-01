@@ -11,6 +11,8 @@
 - [Interstitial](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Interstitial)
 - [Rewarded Video](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Rewarded_Video)
 - [Native](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Native)
+- [Float Ad](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Float_Ad)
+- [Window Ad](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Window_Ad)
 
 # [Tools and Debugging](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Tools_and_Debugging)
 - [GDPR](https://github.com/Atmosplay/AtmosplayAds-iOS/wiki/Tools_and_Debugging#gdpr)

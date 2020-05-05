@@ -14,6 +14,12 @@ self.windowAd.delegate = self;
 ```
 
 ### Show window ad 
+This method add the window ad to your screen.
+
+warning:
+
+1. if you want to update the position, call the `UpdatePointAndWidth()` please.
+2. if you want to show again after hiding, call the `ShowAgainAfterHiding()` please.
 ```objective-c
 // show window ad
 // Before showing, please set the position coordinates and the width of the window
@@ -55,8 +61,12 @@ float width = 150;
 
 - (void)resumeVideo;
 
+// Make the windowAd's hidden value to Yes.
+// Then the user can't see the ad in screen.
 - (void)hiddenWindowAd;
 
+// Make the windowAd's hidden value to No.
+// Then the user will see the ad again.
 - (void)showAgainAfterHiding;
 
 - (void)destroyWindowAd;
@@ -65,7 +75,6 @@ float width = 150;
 
 ### Implementing window ad events
 ```objective-c
-#pragma mark - Float Ad Delegate
 #pragma mark - window ad delegate
 /// Tells the delegate that an ad has been successfully loaded.
 - (void)atmosplayWindowAdDidLoad:(AtmosplayWindowAd *)windowAd {
@@ -84,9 +93,12 @@ float width = 150;
 - (void)atmosplayWindowAdDidEndPlaying:(AtmosplayWindowAd *)windowAd {
     [self addLog:@"atmosplayWindowAdDidEndPlaying"];
 }
+// warning:
+// if you receive this delegate, call `Destroy()` first.
+// then rebuild the window ad object by `new WindowAd()`
+// and when you receive the `HandleWindowAdLoaded()` delegate, show ad at appropriate time.
 - (void)atmosplayWindowAdDidFailToPlay:(AtmosplayWindowAd *)windowAd {
     [self addLog:@"atmosplayWindowAdDidFailToPlay"];
-    [self requestWindowAd];
 }
 /// Tells the delegate that the ad did animate off the screen.
 - (void)atmosplayWindowAdDidDismissScreen:(AtmosplayWindowAd *)windowAd {

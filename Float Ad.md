@@ -20,6 +20,11 @@ You should use the testing id in test phase. Testing id won't generate revenue. 
 ```
 
 ## Show float ad 
+This method add the float ad to your screen.
+
+warning:
+1. if you want to update the position, call the `resetFloatAdFrameWith:width:rootViewController:` please.
+2. if you want to show again after hiding, call the `showAgainAfterHiding` please.
 
 ```objective-c
   // show float ad
@@ -51,8 +56,11 @@ You should use the testing id in test phase. Testing id won't generate revenue. 
 
 ### other method
 ```objective-c
+// Make the floatAd's hidden value to Yes.
+// Then the user can't see the ad in screen.
   - (void)hiddenFloatAd;
-
+// Make the floatAd's hidden value to No.
+// Then the user will see the ad again.
   - (void)showAgainAfterHiding;
   
   - (void)destroyFloatAd;

@@ -18,8 +18,8 @@ This method add the window ad to your screen.
 
 warning:
 
-1. if you want to update the position, call the `UpdatePointAndWidth()` please.
-2. if you want to show again after hiding, call the `ShowAgainAfterHiding()` please.
+1. if you want to update the position, call the `resetWindowAdFrameWith:width:rootViewController:` please.
+2. if you want to show again after hiding, call the `ShowAgainAfterHiding` please.
 ```objective-c
 // show window ad
 // Before showing, please set the position coordinates and the width of the window
@@ -94,9 +94,9 @@ float width = 150;
     [self addLog:@"atmosplayWindowAdDidEndPlaying"];
 }
 // warning:
-// if you receive this delegate, call `Destroy()` first.
-// then rebuild the window ad object by `new WindowAd()`
-// and when you receive the `HandleWindowAdLoaded()` delegate, show ad at appropriate time.
+// if you receive this delegate, call `destroyWindowAd` first.
+// then rebuild the window ad object by `initAndLoadAdWithAppID:adUnitID:`
+// and when you receive the `atmosplayWindowAdDidLoad:` delegate, show ad at appropriate time.
 - (void)atmosplayWindowAdDidFailToPlay:(AtmosplayWindowAd *)windowAd {
     [self addLog:@"atmosplayWindowAdDidFailToPlay"];
 }

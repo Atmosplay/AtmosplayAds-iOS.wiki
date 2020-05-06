@@ -14,12 +14,13 @@ self.windowAd.delegate = self;
 ```
 
 ### Show window ad 
-This method add the window ad to your screen.
+Call this method to place the window ad on the screen.
 
 warning:
 
-1. if you want to update the position, call the `resetWindowAdFrameWith:width:rootViewController:` please.
-2. if you want to show again after hiding, call the `ShowAgainAfterHiding` please.
+1. This method is called for the first time after initialization.
+2. If you want to update the position, call the `resetWindowAdFrameWith:width:rootViewController:` please.
+3. If you want to show again after hiding, call the `ShowAgainAfterHiding` please.
 ```objective-c
 // show window ad
 // Before showing, please set the position coordinates and the width of the window

@@ -62,10 +62,7 @@ if (self.windowAd.isReady) {
 - (void)atmosplayWindowAdDidEndPlaying:(AtmosplayWindowAd *)windowAd {
     [self addLog:@"atmosplayWindowAdDidEndPlaying"];
 }
-// warning:
-// if you receive this delegate, call `destroyWindowAd` first.
-// then rebuild the window ad object by `initAndLoadAdWithAppID:adUnitID:`
-// and when you receive the `atmosplayWindowAdDidLoad:` delegate, show ad at appropriate time.
+/// Tells the delegate that the ad is failed to play.
 - (void)atmosplayWindowAdDidFailToPlay:(AtmosplayWindowAd *)windowAd {
     [self addLog:@"atmosplayWindowAdDidFailToPlay"];
 }

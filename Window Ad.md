@@ -19,7 +19,6 @@ It will auto load the next ad.
 
 ```objective-c
 // show window ad
-// Before showing, please set the position coordinates and the width of the window
 // point：position of the window ad
 // width：width of the window ad
 // transformAngle： transform angle of the window ad

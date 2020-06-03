@@ -15,12 +15,8 @@ self.windowAd.delegate = self;
 
 ### Show window ad 
 Call this method to place the window ad on the screen.
+It will auto load the next ad.
 
-warning:
-
-1. This method is called for the first time after initialization.
-2. If you want to update the position, call the `resetWindowAdFrameWith:width:rootViewController:` please.
-3. If you want to show again after hiding, call the `ShowAgainAfterHiding` please.
 ```objective-c
 // show window ad
 // Before showing, please set the position coordinates and the width of the window
@@ -41,36 +37,9 @@ if (self.windowAd.isReady) {
 }
 ```
 
-### Update window ad position 
-```objective-c
-// Update window ad position 
-// point：position of the window ad
-// width：width of the window ad
-// transformAngle： transform angle of the window ad
-// rootViewController：the vc will show the window ad
-float x = 20.0;
-float y = 100.0;
-float angel = 5;
-float width = 150;
-[self.windowAd resetWindowAdFrameWith:CGPointMake(x, y) width:width transfromAngle:angel rootViewController:self];
-```
-
-### Other method
+### Close window ad
 ```objective
-
-- (void)pauseVideo;
-
-- (void)resumeVideo;
-
-// Make the windowAd's hidden value to Yes.
-// Then the user can't see the ad in screen.
-- (void)hiddenWindowAd;
-
-// Make the windowAd's hidden value to No.
-// Then the user will see the ad again.
-- (void)showAgainAfterHiding;
-
-- (void)destroyWindowAd;
+[self.windowAd closeWindowAd];
 
 ```
 
